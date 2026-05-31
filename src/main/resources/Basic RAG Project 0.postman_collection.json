@@ -1,0 +1,82 @@
+{
+  "info": {
+    "_postman_id": "81429a22-cdf2-41be-bf77-32bc267f08d3",
+    "name": "Basic RAG Project 0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "17802875"
+  },
+  "item": [
+    {
+      "name": "RAG Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/rag/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "rag",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RAG Ingest",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/rag/ingest",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "rag",
+            "ingest"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RAG Query",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"question\": \"What does this system use for local chat and embeddings?\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/rag/query",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "rag",
+            "query"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
